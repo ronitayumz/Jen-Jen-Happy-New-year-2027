@@ -27,6 +27,27 @@ body {
     animation: appear 1.5s ease;
     transform: scale(0.85);
 }
+.photo-gallery {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.photo-gallery h2 {
+    font-size: 16px;
+    color: #e76c9c;
+    margin-bottom: 10px;
+}
+
+.photo-gallery img {
+    width: 85%;
+    max-width: 180px;
+    height: auto;
+    border: 4px solid white;
+    border-radius: 15px;
+    margin: 8px auto;
+    display: block;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
 
 .pikachu {
     font-size: 65px;
