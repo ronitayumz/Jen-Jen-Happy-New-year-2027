@@ -105,11 +105,11 @@ button:active {
         transform: translateY(0);
     }
 }
-.pikachu {
-    width: 150px;
+.pikachu-image img {
+    width: 90px;
     height: auto;
-    max-width: 45%;
+    max-width: 100%;
     object-fit: contain;
     display: block;
-    margin: 0 auto;
+    margin: 10px auto;
 }
