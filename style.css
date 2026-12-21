@@ -106,9 +106,9 @@ button:active {
     }
 }
 .pikachu-image img {
-    width: 90px;
-    height: auto;
-    max-width: 100%;
+    width: 55px !important;
+    height: auto !important;
+    max-width: 55px !important;
     object-fit: contain;
     display: block;
     margin: 10px auto;
