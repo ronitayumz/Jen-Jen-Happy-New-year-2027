@@ -107,7 +107,6 @@ button:active {
 }
 .pikachu-image {
     width: 50vw !important;
-    height: auto !important;
     margin: 15px auto;
 }
 
@@ -115,6 +114,6 @@ button:active {
     width: 100% !important;
     height: auto !important;
     max-width: 100% !important;
-    object-fit: contain !important;
+    object-fit: contain;
     display: block;
 }
