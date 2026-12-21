@@ -27,7 +27,12 @@
             just for you...
         </p>
 
-        <button onclick="openSurprise()">
+       <button onclick="
+document.getElementById('surprise').classList.remove('hidden');
+this.style.display='none';
+document.querySelector('.pikachu-image').style.display='none';
+document.querySelector('.pikachu-text').style.display='none';
+">
             Open Your Surprise ❤️
         </button>
 
