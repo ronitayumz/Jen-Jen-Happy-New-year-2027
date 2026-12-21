@@ -148,3 +148,7 @@ button:active {
     margin: 10px auto !important;
     transform: none !important;
 }
+.welcome p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
