@@ -13,3 +13,4 @@ function openSurprise() {
         behavior: "smooth",
         block: "center"
     });
+}
