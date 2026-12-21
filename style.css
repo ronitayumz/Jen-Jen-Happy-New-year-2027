@@ -105,11 +105,15 @@ button:active {
         transform: translateY(0);
     }
 }
-.pikachu-image img {
-    width: 55px !important;
-    height: auto !important;
-    max-width: 55px !important;
-    object-fit: contain;
-    display: block;
+.pikachu-image {
+    width: 60px !important;
+    height: 60px !important;
     margin: 10px auto;
+    overflow: hidden;
 }
+
+.pikachu-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    display: block;
