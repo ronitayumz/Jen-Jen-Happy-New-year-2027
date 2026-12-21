@@ -104,8 +104,9 @@ button:active {
 }
 
 #surprise {
-    margin-top: 30px;
-    animation: appear 1.5s ease;
+    margin-top: 15px;
+    animation: none !important;
+    display: block;
 }
 
 @keyframes bounce {
