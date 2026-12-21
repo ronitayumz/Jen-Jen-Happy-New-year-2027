@@ -48,11 +48,16 @@ body {
     display: block;
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
-
-.pikachu {
-    font-size: 65px;
+pikachu {
     margin-bottom: 15px;
     animation: bounce 2s infinite;
+}
+
+.pikachu img {
+    width: 110px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
 }
 
 h1 {
