@@ -8,103 +8,95 @@ body {
     min-height: 100vh;
     font-family: 'Trebuchet MS', sans-serif;
     background: linear-gradient(135deg, #fff1a8, #ffcfdf, #d9c5ff);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
-    overflow-x: hidden;
+    gap: 15px;
+    padding: 15px;
     color: #754b28;
-    padding: 20px 0;
+    overflow-x: hidden;
 }
 
-/* MAIN WHITE BOX */
-.welcome {
-    width: 92%;
-    max-width: 420px;
-    min-height: auto;
-    padding: 25px 18px;
-    margin: 15px auto;
-    text-align: center;
-    background: rgba(255, 255, 255, 0.85);
-    border-radius: 25px;
-    box-shadow: 0 10px 40px rgba(120, 70, 100, 0.2);
-    border: 2px solid white;
-    animation: appear 1.5s ease;
-}
-
-/* GIRL PHOTO */
+/* LEFT SIDE - GIRL PHOTO */
 .photo-gallery {
-    width: 90%;
-    max-width: 420px;
-    margin: 15px auto;
+    width: 100%;
     text-align: center;
 }
 
 .photo-gallery h2 {
-    font-size: 23px;
+    font-size: 22px;
     color: #e76c9c;
     margin-bottom: 12px;
 }
 
 .photo-gallery img {
-    width: 85%;
-    max-width: 300px;
-    height: auto;
+    width: 100%;
+    max-width: 100%;
+    height: 65vh;
+    object-fit: cover;
     border: 4px solid white;
     border-radius: 18px;
-    margin: 8px auto;
     display: block;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* RIGHT SIDE - SURPRISE BOX */
+.welcome {
+    width: 100%;
+    max-width: none;
+    min-height: 65vh;
+    padding: 20px 12px;
+    text-align: center;
+    background: rgba(255,255,255,0.85);
+    border-radius: 22px;
+    border: 2px solid white;
+    box-shadow: 0 10px 30px rgba(120,70,100,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: none;
 }
 
 /* PIKACHU */
 .pikachu {
-    margin-bottom: 15px;
+    margin-bottom: 12px;
     animation: bounce 2s infinite;
 }
 
 .pikachu img {
-    width: 150px;
+    width: 100px;
     height: auto;
-    display: block;
-    margin: 0 auto;
 }
 
 /* HEADINGS */
 h1 {
-    font-size: 32px;
+    font-size: 27px;
     color: #f2a900;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 h2 {
-    font-size: 25px;
+    font-size: 22px;
     color: #e76c9c;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 
 /* MESSAGE */
 p {
-    font-size: 19px;
-    line-height: 1.7;
-    margin-bottom: 25px;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
 }
 
 /* BUTTON */
 button {
     background: linear-gradient(45deg, #ffbd42, #ff8fb1);
     border: none;
-    padding: 16px 28px;
+    padding: 13px 18px;
     border-radius: 30px;
     color: white;
-    font-size: 18px;
+    font-size: 15px;
     font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 5px 15px rgba(255, 140, 170, 0.4);
-}
-
-button:active {
-    transform: scale(0.95);
 }
 
 /* HEARTS */
@@ -113,29 +105,21 @@ button:active {
     top: 8%;
     width: 100%;
     text-align: center;
-    font-size: 25px;
-    letter-spacing: 15px;
-    animation: sparkle 3s infinite;
     pointer-events: none;
+    animation: sparkle 3s infinite;
 }
 
-/* SURPRISE */
 .hidden {
     display: none;
 }
 
 #surprise {
     margin-top: 15px;
-    animation: none !important;
 }
 
-/* ANIMATIONS */
 @keyframes bounce {
-    0%, 100% {
-        transform: translateY(0);
-    }
     50% {
-        transform: translateY(-12px);
+        transform: translateY(-10px);
     }
 }
 
@@ -153,25 +137,5 @@ button:active {
     to {
         opacity: 1;
         transform: translateY(0);
-    }
-}
-
-/* SMALL PHONE */
-@media (max-width: 400px) {
-    .welcome {
-        width: 94%;
-        padding: 20px 14px;
-    }
-
-    .photo-gallery img {
-        width: 90%;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    p {
-        font-size: 17px;
     }
 }
