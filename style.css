@@ -8,8 +8,6 @@ body {
     min-height: 100vh;
     font-family: 'Trebuchet MS', sans-serif;
     background: linear-gradient(135deg, #fff1a8, #ffcfdf, #d9c5ff);
-    background-size: 300% 300%;
-    animation: backgroundMove 10s infinite;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -19,43 +17,51 @@ body {
 
 .welcome {
     width: 85%;
-    max-width: 350px;
-    padding: 22px 15px;
-    margin: 15px auto;
+    max-width: 320px;
+    padding: 20px 15px;
     text-align: center;
-    background: rgba(255,255,255,0.85);
-    border-radius: 30px;
-    box-shadow: 0 10px 40px rgba(120,70,100,0.2);
-    border: 3px solid white;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(120, 70, 100, 0.2);
+    border: 2px solid white;
     animation: appear 1.5s ease;
-    position: relative;
-    z-index: 2;
+    transform: scale(0.85);
+}
+.photo-gallery {
+    margin-top: 15px;
+    text-align: center;
 }
 
-.pikachu-image {
-    width: 100px;
+.photo-gallery h2 {
+    font-size: 16px;
+    color: #e76c9c;
+    margin-bottom: 10px;
+}
+
+.photo-gallery img {
+    width: 85%;
+    max-width: 180px;
+    height: auto;
+    border: 4px solid white;
+    border-radius: 15px;
+    margin: 8px auto;
     display: block;
-    margin: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
-
-.pikachu-image img {
-    width: 100%;
-    display: block;
-}
-
-.pikachu {
+pikachu {
     margin-bottom: 15px;
     animation: bounce 2s infinite;
 }
 
 .pikachu img {
-    width: 120px;
+    width: 110px;
+    height: auto;
     display: block;
-    margin: auto;
+    margin: 0 auto;
 }
 
 h1 {
-    font-size: 32px;
+    font-size: 38px;
     color: #f2a900;
     margin-bottom: 15px;
 }
@@ -74,60 +80,28 @@ p {
 
 button {
     background: linear-gradient(45deg, #ffbd42, #ff8fb1);
-    border: 2px solid white;
+    border: none;
     padding: 15px 25px;
     border-radius: 30px;
     color: white;
     font-size: 17px;
     font-weight: bold;
     cursor: pointer;
-    box-shadow: 0 5px 20px rgba(255,140,170,0.4);
+    box-shadow: 0 5px 15px rgba(255, 140, 170, 0.4);
 }
 
 button:active {
     transform: scale(0.95);
 }
 
-.floating-hearts {
+.hearts {
     position: fixed;
     top: 8%;
     width: 100%;
     text-align: center;
     font-size: 25px;
-    letter-spacing: 12px;
-    z-index: 1;
-    animation: heartFloat 3s infinite;
-}
-
-.sparkles {
-    position: fixed;
-    bottom: 8%;
-    width: 100%;
-    text-align: center;
-    font-size: 25px;
     letter-spacing: 15px;
-    animation: sparkle 2s infinite;
-}
-
-.bottom-text {
-    margin-top: 25px;
-    margin-bottom: 0;
-    font-size: 13px;
-    color: #e76c9c;
-}
-
-.photo-gallery {
-    margin-top: 15px;
-    text-align: center;
-}
-
-.photo-gallery img {
-    width: 85%;
-    max-width: 180px;
-    border: 4px solid white;
-    border-radius: 15px;
-    margin: 8px auto;
-    display: block;
+    animation: sparkle 3s infinite;
 }
 
 .hidden {
@@ -136,6 +110,8 @@ button:active {
 
 #surprise {
     margin-top: 15px;
+    animation: none !important;
+    display: block;
 }
 
 @keyframes bounce {
@@ -147,75 +123,37 @@ button:active {
     50% { opacity: 0.4; }
 }
 
-@keyframes heartFloat {
-    50% { transform: translateY(-15px); }
-}
-
 @keyframes appear {
     from {
         opacity: 0;
-        transform: translateY(25px);
+        transform: translateY(20px);
     }
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
-
-@keyframes backgroundMove {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-
-@media (max-width: 480px) {
-    .welcome {
-        width: 92%;
-        padding: 25px 15px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    h2 {
-        font-size: 21px;
-    }
-}
-/* FINAL SIZE FIX */
-
-.welcome {
-    width: 82% !important;
-    max-width: 300px !important;
-    min-height: auto !important;
-    padding: 15px 12px !important;
-    margin: 5px auto !important;
-}
-
 .pikachu-image {
-    width: 170px !important;
-    margin: 5px auto !important;
+    width: 50vw !important;
+    margin: 15px auto;
 }
 
 .pikachu-image img {
     width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    object-fit: contain;
+    display: block;
 }
-
-.pikachu img {
-    width: 90px !important;
+.welcome {
+    width: 96% !important;
+    max-width: 500px !important;
+    min-height: 90vh !important;
+    padding: 30px 20px !important;
+    margin: 10px auto !important;
+    transform: none !important;
 }
-
-h1 {
-    font-size: 27px !important;
-    margin-bottom: 8px !important;
-}
-
-h2 {
-    font-size: 20px !important;
-    margin-bottom: 12px !important;
-}
-
 .welcome p {
-    font-size: 15px !important;
-    margin-bottom: 15px !important;
+    margin-bottom: 25px;
+    line-height: 1.8;
 }
